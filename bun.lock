@@ -13,7 +13,7 @@
       "devDependencies": {
         "@cloudflare/vitest-plugin": "^1.8.4",
         "@types/bun": "^1.4.4",
-        "hyparquet": "^1.33.1",
+        "hyparquet": "^1.33.2",
         "oxfmt": "0.76.0",
         "oxlint": "1.94.0",
         "oxlint-tsgolint": "^7.0.2007",
@@ -370,7 +370,7 @@
 
     "fsevents": ["fsevents@2.3.3", "", { "os": "darwin" }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
 
-    "hyparquet": ["hyparquet@1.33.1", "", {}, "sha512-D623q+KpogNTsmb0sdWXKsi1zrgQTFf2A6MX0vKZChuG7kjA/O+ps7DDfSgGf0rs8SfFP7UqrsDYypxVmmgqZA=="],
+    "hyparquet": ["hyparquet@1.33.2", "", {}, "sha512-ShBSTCzDKG+ruyf2LpZ8DkNjYSmMA/VoBiFBQKi3lpQbste0NFGQfrAobgtnqLA+k+WU9dnXYM0wtIxmuid5Cg=="],
 
     "hyparquet-writer": ["hyparquet-writer@0.18.0", "", { "dependencies": { "hyparquet": "1.32.0" } }, "sha512-1vDuEneasjp2yuk/OnLqli5aArzHQw8NYVbJD7ytpHZ3outmJaHHRcNbA7BiiFxonWGhwgPPWnVSsREv6LxE4A=="],
 
