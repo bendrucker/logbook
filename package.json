@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "hyparquet-writer": "^0.18.0",
-    "instapaper-api": "1.0.0",
+    "instapaper-api": "1.1.0",
     "temporal-polyfill": "^1.0.9",
     "zod": "^4.6.7"
   },
