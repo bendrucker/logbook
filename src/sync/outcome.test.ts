@@ -14,8 +14,16 @@ import { BudgetRefused } from "./budget";
 import { classify } from "./outcome";
 import { MissingSecretError } from "./run";
 
+// `classify` takes `unknown`, so each row's error is typed as what it accepts
+// rather than the one class the array literal's inference would collapse to.
+interface Row {
+  name: string;
+  error: unknown;
+  reason: string;
+}
+
 describe("classify", () => {
-  it.each([
+  it.each<Row>([
     { name: "a Trakt 429", error: new TraktRateLimited(60, ""), reason: "rate_limit.upstream" },
     {
       name: "an Instapaper 429",
@@ -47,7 +55,7 @@ describe("classify", () => {
     expect(classify(error)).toEqual({ outcome: "rate_limited", reason });
   });
 
-  it.each([
+  it.each<Row>([
     { name: "a GitHub 502", error: new GitHubHttpError(502, ""), reason: "upstream.5xx" },
     { name: "a GitHub 401", error: new GitHubHttpError(401, ""), reason: "upstream.4xx" },
     { name: "a Trakt 503", error: new TraktHttpError(503, ""), reason: "upstream.5xx" },
