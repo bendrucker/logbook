@@ -26,7 +26,7 @@
     "@cloudflare/vitest-plugin": "^1.11.3",
     "@types/bun": "^1.4.5",
     "hyparquet": "^1.33.2",
-    "oxfmt": "0.76.0",
+    "oxfmt": "0.83.0",
     "oxlint": "1.95.0",
     "oxlint-tsgolint": "^7.0.2008",
     "typescript": "^7.0.2",
